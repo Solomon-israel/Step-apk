@@ -1,0 +1,51 @@
+.wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+}
+
+.stepContainer {
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 1px 1px 5px rgb(190, 190, 190);
+}
+
+.steps {
+  /* margin: auto; */
+  display: flex;
+  gap: 5rem;
+}
+
+.step {
+  width: 50px;
+  height: 50px;
+  border: 1px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.text {
+  text-align: center;
+}
+
+.btns {
+  display: flex;
+  justify-content: space-between;
+}
+
+.btns button {
+  padding: 8px 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: brown;
+  color: white;
+}
